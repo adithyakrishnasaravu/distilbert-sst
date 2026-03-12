@@ -1,0 +1,1002 @@
+[
+    {
+        "sentence":"my wife is an actress is an utterly charming french comedy that feels so american in sensibility and style it 's virtually its own hollywood remake . ",
+        "label":1,
+        "idx":638
+    },
+    {
+        "sentence":"there 's really only one good idea in this movie , but the director runs with it and presents it with an unforgettable visual panache . ",
+        "label":1,
+        "idx":616
+    },
+    {
+        "sentence":"... nothing scary here except for some awful acting and lame special effects . ",
+        "label":0,
+        "idx":550
+    },
+    {
+        "sentence":"a woman 's pic directed with resonance by ilya chaiken . ",
+        "label":1,
+        "idx":164
+    },
+    {
+        "sentence":"an interesting story with a pertinent ( cinematically unique ) message , told fairly well and scored to perfection , i found myself struggling to put my finger on that elusive `` missing thing . '' ",
+        "label":1,
+        "idx":698
+    },
+    {
+        "sentence":"gives you the steady pulse of life in a beautiful city viewed through the eyes of a character who , in spite of tragic loss and increasing decrepitude , knows in his bones that he is one of the luckiest men alive . ",
+        "label":1,
+        "idx":459
+    },
+    {
+        "sentence":"... a hollow joke told by a cinematic gymnast having too much fun embellishing the misanthropic tale to actually engage it . ",
+        "label":0,
+        "idx":56
+    },
+    {
+        "sentence":"a good piece of work more often than not . ",
+        "label":1,
+        "idx":424
+    },
+    {
+        "sentence":"a sequence of ridiculous shoot - 'em - up scenes . ",
+        "label":0,
+        "idx":35
+    },
+    {
+        "sentence":"an unwise amalgam of broadcast news and vibes . ",
+        "label":0,
+        "idx":328
+    },
+    {
+        "sentence":"a great ensemble cast ca n't lift this heartfelt enterprise out of the familiar . ",
+        "label":0,
+        "idx":382
+    },
+    {
+        "sentence":"it 's a buggy drag . ",
+        "label":0,
+        "idx":822
+    },
+    {
+        "sentence":"for starters , the story is just too slim . ",
+        "label":0,
+        "idx":197
+    },
+    {
+        "sentence":"there ought to be a directing license , so that ed burns can have his revoked . ",
+        "label":0,
+        "idx":202
+    },
+    {
+        "sentence":"what 's surprising about full frontal is that despite its overt self-awareness , parts of the movie still manage to break past the artifice and thoroughly engage you . ",
+        "label":1,
+        "idx":747
+    },
+    {
+        "sentence":"rarely has leukemia looked so shimmering and benign . ",
+        "label":0,
+        "idx":171
+    },
+    {
+        "sentence":"even horror fans will most likely not find what they 're seeking with trouble every day ; the movie lacks both thrills and humor . ",
+        "label":0,
+        "idx":14
+    },
+    {
+        "sentence":"this is a story of two misfits who do n't stand a chance alone , but together they are magnificent . ",
+        "label":1,
+        "idx":60
+    },
+    {
+        "sentence":"just embarrassment and a vague sense of shame . ",
+        "label":0,
+        "idx":632
+    },
+    {
+        "sentence":"( t ) here 's only so much anyone can do with a florid , overplotted , anne rice rock 'n' roll vampire novel before the built-in silliness of the whole affair defeats them . ",
+        "label":0,
+        "idx":531
+    },
+    {
+        "sentence":"too much of it feels unfocused and underdeveloped . ",
+        "label":0,
+        "idx":319
+    },
+    {
+        "sentence":"far more imaginative and ambitious than the trivial , cash-in features nickelodeon has made from its other animated tv series . ",
+        "label":1,
+        "idx":225
+    },
+    {
+        "sentence":"something akin to a japanese alice through the looking glass , except that it seems to take itself far more seriously . ",
+        "label":1,
+        "idx":448
+    },
+    {
+        "sentence":"you will emerge with a clearer view of how the gears of justice grind on and the death report comes to share airtime alongside the farm report . ",
+        "label":1,
+        "idx":472
+    },
+    {
+        "sentence":"there 's something auspicious , and daring , too , about the artistic instinct that pushes a majority-oriented director like steven spielberg to follow a.i. with this challenging report so liable to unnerve the majority . ",
+        "label":1,
+        "idx":763
+    },
+    {
+        "sentence":"burns never really harnesses to full effect the energetic cast . ",
+        "label":0,
+        "idx":631
+    },
+    {
+        "sentence":"for the most part , it 's a work of incendiary genius , steering clear of knee-jerk reactions and quick solutions . ",
+        "label":1,
+        "idx":371
+    },
+    {
+        "sentence":"that dogged good will of the parents and ` vain ' jia 's defoliation of ego , make the film touching despite some doldrums . ",
+        "label":1,
+        "idx":204
+    },
+    {
+        "sentence":"although huppert 's intensity and focus has a raw exhilaration about it , the piano teacher is anything but fun . ",
+        "label":0,
+        "idx":544
+    },
+    {
+        "sentence":"the terrific and bewilderingly underrated campbell scott gives a star performance that is nothing short of mesmerizing . ",
+        "label":1,
+        "idx":593
+    },
+    {
+        "sentence":"though moonlight mile is replete with acclaimed actors and actresses and tackles a subject that 's potentially moving , the movie is too predictable and too self-conscious to reach a level of high drama . ",
+        "label":0,
+        "idx":798
+    },
+    {
+        "sentence":"an unclassifiably awful study in self - and audience-abuse . ",
+        "label":0,
+        "idx":619
+    },
+    {
+        "sentence":"made with no discernible craft and monstrously sanctimonious in dealing with childhood loss . ",
+        "label":0,
+        "idx":745
+    },
+    {
+        "sentence":"sade is an engaging look at the controversial eponymous and fiercely atheistic hero . ",
+        "label":1,
+        "idx":53
+    },
+    {
+        "sentence":"samira makhmalbaf 's new film blackboards is much like the ethos of a stream of consciousness , although , it 's unfortunate for the viewer that the thoughts and reflections coming through are torpid and banal ",
+        "label":0,
+        "idx":703
+    },
+    {
+        "sentence":"the moviegoing equivalent of going to a dinner party and being forced to watch the host and hostess 's home video of their baby 's birth . ",
+        "label":0,
+        "idx":620
+    },
+    {
+        "sentence":"it can not be enjoyed , even on the level that one enjoys a bad slasher flick , primarily because it is dull . ",
+        "label":0,
+        "idx":581
+    },
+    {
+        "sentence":"an infectious cultural fable with a tasty balance of family drama and frenetic comedy . ",
+        "label":1,
+        "idx":769
+    },
+    {
+        "sentence":"the film tunes into a grief that could lead a man across centuries . ",
+        "label":1,
+        "idx":243
+    },
+    {
+        "sentence":"another one of those estrogen overdose movies like `` divine secrets of the ya ya sisterhood , '' except that the writing , acting and character development are a lot better . ",
+        "label":1,
+        "idx":561
+    },
+    {
+        "sentence":"a must-see for the david mamet enthusiast and for anyone who appreciates intelligent , stylish moviemaking . ",
+        "label":1,
+        "idx":185
+    },
+    {
+        "sentence":"it moves quickly , adroitly , and without fuss ; it does n't give you time to reflect on the inanity -- and the cold war datedness -- of its premise . ",
+        "label":1,
+        "idx":422
+    },
+    {
+        "sentence":"his last movie was poetically romantic and full of indelible images , but his latest has nothing going for it . ",
+        "label":0,
+        "idx":101
+    },
+    {
+        "sentence":"the affectionate loopiness that once seemed congenital to demme 's perspective has a tough time emerging from between the badly dated cutesy-pie mystery scenario and the newfangled hollywood post-production effects . ",
+        "label":0,
+        "idx":811
+    },
+    {
+        "sentence":"at its worst , it implodes in a series of very bad special effects . ",
+        "label":0,
+        "idx":380
+    },
+    {
+        "sentence":"richard gere and diane lane put in fine performances as does french actor oliver martinez . ",
+        "label":1,
+        "idx":666
+    },
+    {
+        "sentence":"a lean , deftly shot , well-acted , weirdly retro thriller that recalls a raft of '60s and '70s european-set spy pictures . ",
+        "label":1,
+        "idx":809
+    },
+    {
+        "sentence":"or emptying rat traps . ",
+        "label":0,
+        "idx":635
+    },
+    {
+        "sentence":"one of the smartest takes on singles culture i 've seen in a long time . ",
+        "label":1,
+        "idx":116
+    },
+    {
+        "sentence":"for this reason and this reason only -- the power of its own steadfast , hoity-toity convictions -- chelsea walls deserves a medal . ",
+        "label":1,
+        "idx":276
+    },
+    {
+        "sentence":"serving sara does n't serve up a whole lot of laughs . ",
+        "label":0,
+        "idx":298
+    },
+    {
+        "sentence":"though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining . ",
+        "label":0,
+        "idx":184
+    },
+    {
+        "sentence":"it seems like i have been waiting my whole life for this movie and now i ca n't wait for the sequel . ",
+        "label":1,
+        "idx":172
+    },
+    {
+        "sentence":"the film is beautifully mounted , but , more to the point , the issues are subtly presented , managing to walk a fine line with regard to the question of joan 's madness . ",
+        "label":1,
+        "idx":664
+    },
+    {
+        "sentence":"a solid film ... but more conscientious than it is truly stirring . ",
+        "label":1,
+        "idx":143
+    },
+    {
+        "sentence":"a synthesis of cliches and absurdities that seems positively decadent in its cinematic flash and emptiness . ",
+        "label":0,
+        "idx":46
+    },
+    {
+        "sentence":"for the most part , director anne-sophie birot 's first feature is a sensitive , extraordinarily well-acted drama . ",
+        "label":1,
+        "idx":51
+    },
+    {
+        "sentence":"not an objectionable or dull film ; it merely lacks everything except good intentions . ",
+        "label":0,
+        "idx":765
+    },
+    {
+        "sentence":"in the end , we are left with something like two ships passing in the night rather than any insights into gay love , chinese society or the price one pays for being dishonest . ",
+        "label":0,
+        "idx":127
+    },
+    {
+        "sentence":"villeneuve spends too much time wallowing in bibi 's generic angst ( there are a lot of shots of her gazing out windows ) . ",
+        "label":0,
+        "idx":512
+    },
+    {
+        "sentence":"a spellbinding african film about the modern condition of rootlessness , a state experienced by millions around the globe . ",
+        "label":1,
+        "idx":816
+    },
+    {
+        "sentence":"but it could have been worse . ",
+        "label":0,
+        "idx":321
+    },
+    {
+        "sentence":"the acting , costumes , music , cinematography and sound are all astounding given the production 's austere locales . ",
+        "label":1,
+        "idx":3
+    },
+    {
+        "sentence":"it 's everything you do n't go to the movies for . ",
+        "label":0,
+        "idx":724
+    },
+    {
+        "sentence":"miller is playing so free with emotions , and the fact that children are hostages to fortune , that he makes the audience hostage to his swaggering affectation of seriousness . ",
+        "label":1,
+        "idx":850
+    },
+    {
+        "sentence":"neither parker nor donovan is a typical romantic lead , but they bring a fresh , quirky charm to the formula . ",
+        "label":1,
+        "idx":100
+    },
+    {
+        "sentence":"what really makes it special is that it pulls us into its world , gives us a hero whose suffering and triumphs we can share , surrounds him with interesting characters and sends us out of the theater feeling we 've shared a great adventure . ",
+        "label":1,
+        "idx":334
+    },
+    {
+        "sentence":"one of the more intelligent children 's movies to hit theaters this year . ",
+        "label":1,
+        "idx":250
+    },
+    {
+        "sentence":"a movie with a real anarchic flair . ",
+        "label":1,
+        "idx":868
+    },
+    {
+        "sentence":"this is a winning ensemble comedy that shows canadians can put gentle laughs and equally gentle sentiments on the button , just as easily as their counterparts anywhere else in the world . ",
+        "label":1,
+        "idx":198
+    },
+    {
+        "sentence":"of course , by more objective measurements it 's still quite bad . ",
+        "label":0,
+        "idx":226
+    },
+    {
+        "sentence":"it 's hard to imagine alan arkin being better than he is in this performance . ",
+        "label":1,
+        "idx":753
+    },
+    {
+        "sentence":"while its careful pace and seemingly opaque story may not satisfy every moviegoer 's appetite , the film 's final scene is soaringly , transparently moving . ",
+        "label":1,
+        "idx":766
+    },
+    {
+        "sentence":"a beguiling splash of pastel colors and prankish comedy from disney . ",
+        "label":1,
+        "idx":326
+    },
+    {
+        "sentence":"not since tom cruise in risky business has an actor made such a strong impression in his underwear . ",
+        "label":1,
+        "idx":697
+    },
+    {
+        "sentence":"there has always been something likable about the marquis de sade . ",
+        "label":1,
+        "idx":367
+    },
+    {
+        "sentence":"anchored by friel and williams 's exceptional performances , the film 's power lies in its complexity . ",
+        "label":1,
+        "idx":498
+    },
+    {
+        "sentence":"leigh 's film is full of memorable performances from top to bottom . ",
+        "label":1,
+        "idx":169
+    },
+    {
+        "sentence":"in execution , this clever idea is far less funny than the original , killers from space . ",
+        "label":0,
+        "idx":131
+    },
+    {
+        "sentence":"a big , gorgeous , sprawling swashbuckler that delivers its diversions in grand , uncomplicated fashion . ",
+        "label":1,
+        "idx":151
+    },
+    {
+        "sentence":"the title not only describes its main characters , but the lazy people behind the camera as well . ",
+        "label":0,
+        "idx":44
+    },
+    {
+        "sentence":"if you can stomach the rough content , it 's worth checking out for the performances alone . ",
+        "label":1,
+        "idx":310
+    },
+    {
+        "sentence":"the son 's room is a triumph of gentility that earns its moments of pathos . ",
+        "label":1,
+        "idx":77
+    },
+    {
+        "sentence":"that is a compliment to kuras and miller . ",
+        "label":1,
+        "idx":138
+    },
+    {
+        "sentence":"nothing 's at stake , just a twisty double-cross you can smell a mile away -- still , the derivative nine queens is lots of fun . ",
+        "label":1,
+        "idx":224
+    },
+    {
+        "sentence":"you wo n't like roger , but you will quickly recognize him . ",
+        "label":0,
+        "idx":92
+    },
+    {
+        "sentence":"complete lack of originality , cleverness or even visible effort ",
+        "label":0,
+        "idx":315
+    },
+    {
+        "sentence":"against all odds in heaven and hell , it creeped me out just fine . ",
+        "label":1,
+        "idx":614
+    },
+    {
+        "sentence":"chokes on its own depiction of upper-crust decorum . ",
+        "label":0,
+        "idx":281
+    },
+    {
+        "sentence":"k-19 exploits our substantial collective fear of nuclear holocaust to generate cheap hollywood tension . ",
+        "label":0,
+        "idx":285
+    },
+    {
+        "sentence":"morton uses her face and her body language to bring us morvern 's soul , even though the character is almost completely deadpan . ",
+        "label":1,
+        "idx":193
+    },
+    {
+        "sentence":"the jabs it employs are short , carefully placed and dead-center . ",
+        "label":1,
+        "idx":643
+    },
+    {
+        "sentence":"the lower your expectations , the more you 'll enjoy it . ",
+        "label":0,
+        "idx":183
+    },
+    {
+        "sentence":"the last 20 minutes are somewhat redeeming , but most of the movie is the same teenage american road-trip drek we 've seen before - only this time you have to read the fart jokes ",
+        "label":0,
+        "idx":444
+    },
+    {
+        "sentence":"the talented and clever robert rodriguez perhaps put a little too much heart into his first film and did n't reserve enough for his second . ",
+        "label":0,
+        "idx":147
+    },
+    {
+        "sentence":"on the whole , the movie lacks wit , feeling and believability to compensate for its incessant coarseness and banality . ",
+        "label":0,
+        "idx":98
+    },
+    {
+        "sentence":"overall very good for what it 's trying to do . ",
+        "label":1,
+        "idx":150
+    },
+    {
+        "sentence":"drops you into a dizzying , volatile , pressure-cooker of a situation that quickly snowballs out of control , while focusing on the what much more than the why . ",
+        "label":1,
+        "idx":673
+    },
+    {
+        "sentence":"a psychological thriller with a genuinely spooky premise and an above-average cast , actor bill paxton 's directing debut is a creepy slice of gothic rural americana . ",
+        "label":1,
+        "idx":222
+    },
+    {
+        "sentence":"... an otherwise intense , twist-and-turn thriller that certainly should n't hurt talented young gaghan 's resume . ",
+        "label":1,
+        "idx":793
+    },
+    {
+        "sentence":"offers much to enjoy ... and a lot to mull over in terms of love , loyalty and the nature of staying friends . ",
+        "label":1,
+        "idx":636
+    },
+    {
+        "sentence":"care deftly captures the wonder and menace of growing up , but he never really embraces the joy of fuhrman 's destructive escapism or the grace-in-rebellion found by his characters . ",
+        "label":0,
+        "idx":513
+    },
+    {
+        "sentence":"warm water under a red bridge is a quirky and poignant japanese film that explores the fascinating connections between women , water , nature , and sexuality . ",
+        "label":1,
+        "idx":120
+    },
+    {
+        "sentence":"sam mendes has become valedictorian at the school for soft landings and easy ways out . ",
+        "label":0,
+        "idx":115
+    },
+    {
+        "sentence":"fancy a real downer ? ",
+        "label":0,
+        "idx":601
+    },
+    {
+        "sentence":"do not see this film . ",
+        "label":0,
+        "idx":539
+    },
+    {
+        "sentence":"suffers from the lack of a compelling or comprehensible narrative . ",
+        "label":0,
+        "idx":130
+    },
+    {
+        "sentence":"martin and barbara are complex characters -- sometimes tender , sometimes angry -- and the delicate performances by sven wollter and viveka seldahl make their hopes and frustrations vivid . ",
+        "label":1,
+        "idx":231
+    },
+    {
+        "sentence":"corpus collosum -- while undeniably interesting -- wore out its welcome well before the end credits rolled about 45 minutes in . ",
+        "label":0,
+        "idx":713
+    },
+    {
+        "sentence":"what the film lacks in general focus it makes up for in compassion , as corcuera manages to find the seeds of hope in the form of collective action . ",
+        "label":1,
+        "idx":219
+    },
+    {
+        "sentence":"it feels like an after-school special gussied up with some fancy special effects , and watching its rote plot points connect is about as exciting as gazing at an egg timer for 93 minutes . ",
+        "label":0,
+        "idx":50
+    },
+    {
+        "sentence":"tries to add some spice to its quirky sentiments but the taste is all too familiar . ",
+        "label":0,
+        "idx":379
+    },
+    {
+        "sentence":"the film 's performances are thrilling . ",
+        "label":1,
+        "idx":179
+    },
+    {
+        "sentence":"maud and roland 's search for an unknowable past makes for a haunting literary detective story , but labute pulls off a neater trick in possession : he makes language sexy . ",
+        "label":1,
+        "idx":406
+    },
+    {
+        "sentence":"what was once original has been co-opted so frequently that it now seems pedestrian . ",
+        "label":0,
+        "idx":305
+    },
+    {
+        "sentence":"it 's a charming and often affecting journey . ",
+        "label":1,
+        "idx":0
+    },
+    {
+        "sentence":"it 's one heck of a character study -- not of hearst or davies but of the unique relationship between them . ",
+        "label":1,
+        "idx":421
+    },
+    {
+        "sentence":"too often , the viewer is n't reacting to humor so much as they are wincing back in repugnance . ",
+        "label":0,
+        "idx":108
+    },
+    {
+        "sentence":"it wants to tweak them with a taste of tangy new humor . ",
+        "label":1,
+        "idx":823
+    },
+    {
+        "sentence":"this surreal gilliam-esque film is also a troubling interpretation of ecclesiastes . ",
+        "label":1,
+        "idx":812
+    },
+    {
+        "sentence":"building slowly and subtly , the film , sporting a breezy spontaneity and realistically drawn characterizations , develops into a significant character study that is both moving and wise . ",
+        "label":1,
+        "idx":594
+    },
+    {
+        "sentence":"first-time writer-director serry shows a remarkable gift for storytelling with this moving , effective little film . ",
+        "label":1,
+        "idx":603
+    },
+    {
+        "sentence":"too slow , too long and too little happens . ",
+        "label":0,
+        "idx":650
+    },
+    {
+        "sentence":"there are simply too many ideas floating around -- part farce , part sliding doors , part pop video -- and yet failing to exploit them . ",
+        "label":0,
+        "idx":408
+    },
+    {
+        "sentence":"although german cooking does not come readily to mind when considering the world 's best cuisine , mostly martha could make deutchland a popular destination for hungry tourists . ",
+        "label":1,
+        "idx":558
+    },
+    {
+        "sentence":"has a lot of the virtues of eastwood at his best . ",
+        "label":1,
+        "idx":48
+    },
+    {
+        "sentence":"irwin is a man with enough charisma and audacity to carry a dozen films , but this particular result is ultimately held back from being something greater . ",
+        "label":0,
+        "idx":805
+    },
+    {
+        "sentence":"lapaglia 's ability to convey grief and hope works with weaver 's sensitive reactions to make this a two-actor master class . ",
+        "label":1,
+        "idx":511
+    },
+    {
+        "sentence":"to say this was done better in wilder 's some like it hot is like saying the sun rises in the east . ",
+        "label":0,
+        "idx":211
+    },
+    {
+        "sentence":"i 'm just too bored to care . ",
+        "label":0,
+        "idx":419
+    },
+    {
+        "sentence":"basically a static series of semi-improvised ( and semi-coherent ) raps between the stars . ",
+        "label":0,
+        "idx":278
+    },
+    {
+        "sentence":"add yet another hat to a talented head , clooney 's a good director . ",
+        "label":1,
+        "idx":859
+    },
+    {
+        "sentence":"uses high comedy to evoke surprising poignance . ",
+        "label":1,
+        "idx":72
+    },
+    {
+        "sentence":"despite all evidence to the contrary , this clunker has somehow managed to pose as an actual feature movie , the kind that charges full admission and gets hyped on tv and purports to amuse small children and ostensible adults . ",
+        "label":0,
+        "idx":582
+    },
+    {
+        "sentence":"cq 's reflection of artists and the love of cinema-and-self suggests nothing less than a new voice that deserves to be considered as a possible successor to the best european directors . ",
+        "label":1,
+        "idx":482
+    },
+    {
+        "sentence":"it 's so mediocre , despite the dynamic duo on the marquee , that we just ca n't get no satisfaction . ",
+        "label":0,
+        "idx":538
+    },
+    {
+        "sentence":"an exhilarating futuristic thriller-noir , minority report twists the best of technology around a gripping story , delivering a riveting , pulse intensifying escapist adventure of the first order ",
+        "label":1,
+        "idx":427
+    },
+    {
+        "sentence":"the film 's tone and pacing are off almost from the get-go . ",
+        "label":0,
+        "idx":572
+    },
+    {
+        "sentence":"jason x is positively anti-darwinian : nine sequels and 400 years later , the teens are none the wiser and jason still kills on auto-pilot . ",
+        "label":0,
+        "idx":356
+    },
+    {
+        "sentence":"the problem with this film is that it lacks focus . ",
+        "label":0,
+        "idx":474
+    },
+    {
+        "sentence":"nothing in waking up in reno ever inspired me to think of its inhabitants as anything more than markers in a screenplay . ",
+        "label":0,
+        "idx":551
+    },
+    {
+        "sentence":"while the ideas about techno-saturation are far from novel , they 're presented with a wry dark humor . ",
+        "label":1,
+        "idx":425
+    },
+    {
+        "sentence":"( director ) o'fallon manages to put some lovely pictures up on the big screen , but his skill at telling a story -- he also contributed to the screenplay -- falls short . ",
+        "label":0,
+        "idx":575
+    },
+    {
+        "sentence":"looks and feels like a project better suited for the small screen . ",
+        "label":0,
+        "idx":136
+    },
+    {
+        "sentence":"whether writer-director anne fontaine 's film is a ghost story , an account of a nervous breakdown , a trip down memory lane , all three or none of the above , it is as seductive as it is haunting . ",
+        "label":1,
+        "idx":394
+    },
+    {
+        "sentence":"the words , ` frankly , my dear , i do n't give a damn , ' have never been more appropriate . ",
+        "label":0,
+        "idx":645
+    },
+    {
+        "sentence":"and that leaves a hole in the center of the salton sea . ",
+        "label":0,
+        "idx":330
+    },
+    {
+        "sentence":"it 's a beautiful madness . ",
+        "label":1,
+        "idx":773
+    },
+    {
+        "sentence":"not the kind of film that will appeal to a mainstream american audience , but there is a certain charm about the film that makes it a suitable entry into the fest circuit . ",
+        "label":1,
+        "idx":772
+    },
+    {
+        "sentence":"this flick is about as cool and crowd-pleasing as a documentary can get . ",
+        "label":1,
+        "idx":626
+    },
+    {
+        "sentence":"all that 's missing is the spontaneity , originality and delight . ",
+        "label":0,
+        "idx":218
+    },
+    {
+        "sentence":"it 's refreshing to see a girl-power movie that does n't feel it has to prove anything . ",
+        "label":1,
+        "idx":400
+    },
+    {
+        "sentence":"unfortunately , it 's not silly fun unless you enjoy really bad movies . ",
+        "label":0,
+        "idx":180
+    },
+    {
+        "sentence":"there is a fabric of complex ideas here , and feelings that profoundly deepen them . ",
+        "label":1,
+        "idx":344
+    },
+    {
+        "sentence":"nicks , seemingly uncertain what 's going to make people laugh , runs the gamut from stale parody to raunchy sex gags to formula romantic comedy . ",
+        "label":0,
+        "idx":25
+    },
+    {
+        "sentence":"a solid examination of the male midlife crisis . ",
+        "label":1,
+        "idx":154
+    },
+    {
+        "sentence":"it gets onto the screen just about as much of the novella as one could reasonably expect , and is engrossing and moving in its own right . ",
+        "label":1,
+        "idx":726
+    },
+    {
+        "sentence":"zhang ... has done an amazing job of getting realistic performances from his mainly nonprofessional cast . ",
+        "label":1,
+        "idx":404
+    },
+    {
+        "sentence":"it 's a stunning lyrical work of considerable force and truth . ",
+        "label":1,
+        "idx":479
+    },
+    {
+        "sentence":"pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins . ",
+        "label":0,
+        "idx":20
+    },
+    {
+        "sentence":"davis ... is so enamored of her own creation that she ca n't see how insufferable the character is . ",
+        "label":0,
+        "idx":612
+    },
+    {
+        "sentence":"having had the good sense to cast actors who are , generally speaking , adored by the movie-going public , khouri then gets terrific performances from them all . ",
+        "label":1,
+        "idx":336
+    },
+    {
+        "sentence":"a nightmare date with a half-formed wit done a great disservice by a lack of critical distance and a sad trust in liberal arts college bumper sticker platitudes . ",
+        "label":0,
+        "idx":155
+    },
+    {
+        "sentence":"no aspirations to social import inform the movie version . ",
+        "label":0,
+        "idx":694
+    },
+    {
+        "sentence":"offers very little genuine romance and even fewer laughs ... a sad sitcom of a movie , largely devoid of charm . ",
+        "label":0,
+        "idx":576
+    },
+    {
+        "sentence":"a giggle-inducing comedy with snappy dialogue and winning performances by an unlikely team of oscar-winners : susan sarandon and goldie hawn . ",
+        "label":1,
+        "idx":835
+    },
+    {
+        "sentence":"the structure the film takes may find matt damon and ben affleck once again looking for residuals as this officially completes a good will hunting trilogy that was never planned . ",
+        "label":1,
+        "idx":782
+    },
+    {
+        "sentence":"a swashbuckling tale of love , betrayal , revenge and above all , faith . ",
+        "label":1,
+        "idx":352
+    },
+    {
+        "sentence":"a rarity among recent iranian films : it 's a comedy full of gentle humor that chides the absurdity of its protagonist 's plight . ",
+        "label":1,
+        "idx":259
+    },
+    {
+        "sentence":"the film 's hackneyed message is not helped by the thin characterizations , nonexistent plot and pretentious visual style . ",
+        "label":0,
+        "idx":429
+    },
+    {
+        "sentence":"the weight of the piece , the unerring professionalism of the chilly production , and the fascination embedded in the lurid topic prove recommendation enough . ",
+        "label":1,
+        "idx":36
+    },
+    {
+        "sentence":"in exactly 89 minutes , most of which passed as slowly as if i 'd been sitting naked on an igloo , formula 51 sank from quirky to jerky to utter turkey . ",
+        "label":0,
+        "idx":9
+    },
+    {
+        "sentence":"it confirms fincher 's status as a film maker who artfully bends technical know-how to the service of psychological insight . ",
+        "label":1,
+        "idx":794
+    },
+    {
+        "sentence":"from the opening scenes , it 's clear that all about the benjamins is a totally formulaic movie . ",
+        "label":0,
+        "idx":545
+    },
+    {
+        "sentence":"when leguizamo finally plugged an irritating character late in the movie . ",
+        "label":0,
+        "idx":388
+    },
+    {
+        "sentence":"vera 's three actors -- moll\u00e0 , gil and bardem -- excel in insightful , empathetic performances . ",
+        "label":1,
+        "idx":723
+    },
+    {
+        "sentence":"no screen fantasy-adventure in recent memory has the showmanship of clones ' last 45 minutes . ",
+        "label":1,
+        "idx":685
+    },
+    {
+        "sentence":"more romantic , more emotional and ultimately more satisfying than the teary-eyed original . ",
+        "label":1,
+        "idx":686
+    },
+    {
+        "sentence":"if director michael dowse only superficially understands his characters , he does n't hold them in contempt . ",
+        "label":0,
+        "idx":399
+    },
+    {
+        "sentence":"not far beneath the surface , this reconfigured tale asks disturbing questions about those things we expect from military epics . ",
+        "label":1,
+        "idx":517
+    },
+    {
+        "sentence":"it takes a strange kind of laziness to waste the talents of robert forster , anne meara , eugene levy , and reginald veljohnson all in the same movie . ",
+        "label":0,
+        "idx":11
+    },
+    {
+        "sentence":"delivers the same old same old , tarted up with latin flava and turned out by hollywood playas . ",
+        "label":0,
+        "idx":176
+    },
+    {
+        "sentence":"a dumb movie with dumb characters doing dumb things and you have to be really dumb not to see where this is going . ",
+        "label":0,
+        "idx":268
+    },
+    {
+        "sentence":"for the first time in years , de niro digs deep emotionally , perhaps because he 's been stirred by the powerful work of his co-stars . ",
+        "label":1,
+        "idx":696
+    },
+    {
+        "sentence":"this is so bad . ",
+        "label":0,
+        "idx":493
+    },
+    {
+        "sentence":"charles ' entertaining film chronicles seinfeld 's return to stand-up comedy after the wrap of his legendary sitcom , alongside wannabe comic adams ' attempts to get his shot at the big time . ",
+        "label":1,
+        "idx":426
+    },
+    {
+        "sentence":"the iditarod lasts for days - this just felt like it did . ",
+        "label":0,
+        "idx":21
+    },
+    {
+        "sentence":"even on those rare occasions when the narrator stops yammering , miller 's hand often feels unsure . ",
+        "label":0,
+        "idx":454
+    },
+    {
+        "sentence":"though only 60 minutes long , the film is packed with information and impressions . ",
+        "label":1,
+        "idx":577
+    },
+    {
+        "sentence":"that 's a cheat . ",
+        "label":0,
+        "idx":790
+    },
+    {
+        "sentence":"hardly a masterpiece , but it introduces viewers to a good charitable enterprise and some interesting real people . ",
+        "label":1,
+        "idx":91
+    },
+    {
+        "sentence":"while ( hill ) has learned new tricks , the tricks alone are not enough to salvage this lifeless boxing film . ",
+        "label":0,
+        "idx":144
+    },
+    {
+        "sentence":"verbinski implements every hack-artist trick to give us the ooky-spookies . ",
+        "label":0,
+        "idx":670
+    },
+    {
+        "sentence":"reign of fire looks as if it was made without much thought -- and is best watched that way . ",
+        "label":1,
+        "idx":230
+    },
+    {
+        "sentence":"one of those energetic surprises , an original that pleases almost everyone who sees it . ",
+        "label":1,
+        "idx":569
+    },
+    {
+        "sentence":"the draw ( for `` big bad love '' ) is a solid performance by arliss howard . ",
+        "label":1,
+        "idx":80
+    },
+    {
+        "sentence":"one of those pictures whose promising , if rather precious , premise is undercut by amateurish execution . ",
+        "label":0,
+        "idx":585
+    },
+    {
+        "sentence":"an artful , intelligent film that stays within the confines of a well-established genre . ",
+        "label":1,
+        "idx":206
+    },
+    {
+        "sentence":"it offers little beyond the momentary joys of pretty and weightless intellectual entertainment . ",
+        "label":0,
+        "idx":45
+    },
+    {
+        "sentence":"it treats women like idiots . ",
+        "label":0,
+        "idx":554
+    }
+]
